@@ -1,0 +1,21 @@
+[commit] [main 10566ad] auto-deploy 2026-12-28
+ 16 files changed, 8723 insertions(+), 4032 deletions(-)
+ create mode 100644 _bak_2026-12-28_before_1033.md
+ create mode 100644 _bak_2026-12-28_before_1045.md
+ create mode 100644 _deploy_1228_1800.log
+ create mode 100644 summaries/weekly/aivideo-2026-W52.md
+ create mode 100644 summaries/weekly/business-2026-W52.md
+ create mode 100644 summaries/weekly/content-digest-2026-W52.md
+ create mode 100644 summaries/weekly/elderly-care-2026-W52.md
+ create mode 100644 summaries/weekly/hotel-2026-W52.md
+ create mode 100644 summaries/weekly/interview-gems-2026-W52.md
+ create mode 100644 summaries/weekly/real-estate-2026-W52.md
+ create mode 100644 summaries/weekly/tourism-2026-W52.md
+PUT  _bak_2026-12-01_before_1027.md  (update)
+PUT  _bak_2026-12-22_before_1023.md  (update)
+PUT  _bak_2026-12-28_before_1033.md  (new)
+PUT  _bak_2026-12-28_before_1045.md  (new)
+PUT  _deploy_1221_1800.log  (update)
+PUT  _deploy_1223_1800.log  (update)
+PUT  _deploy_1225_1800.log  (update)
+PUT  _deploy_1225_1800_r2.log  (update)

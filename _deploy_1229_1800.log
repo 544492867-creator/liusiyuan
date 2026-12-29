@@ -1,0 +1,17 @@
+[commit] [main 0b5acb5] auto-deploy 2026-12-29
+ 13 files changed, 5374 insertions(+), 3802 deletions(-)
+ create mode 100644 _bak_2026-12-29_before_1055.md
+ create mode 100644 _bak_2026-12-29_before_1118.md
+ create mode 100644 _deploy_1229_1800.log
+ create mode 100644 reports/business/_bak_2026-12-29_before_1059.md
+PUT  _bak_2026-12-01_before_1027.md  (update)
+PUT  _bak_2026-12-22_before_1023.md  (update)
+PUT  _bak_2026-12-28_before_1115.md  (update)
+PUT  _bak_2026-12-29_before_1055.md  (new)
+PUT  _bak_2026-12-29_before_1118.md  (new)
+PUT  _deploy_1221_1800.log  (update)
+PUT  _deploy_1223_1800.log  (update)
+PUT  _deploy_1225_1800.log  (update)
+PUT  _deploy_1225_1800_r2.log  (update)
+PUT  _deploy_1228_1800.log  (update)
+PUT  _deploy_1228_1800_r2.log  (update)
